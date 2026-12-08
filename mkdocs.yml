@@ -1,0 +1,9 @@
+site_name: HappyWan 45s Video Spec Notes
+site_description: Technical reference for 45-second single-pass AI video generation, 70-asset multimodal referencing, and per-second credit math.
+docs_dir: docs
+theme:
+  name: readthedocs
+nav:
+  - Overview: index.md
+  - 480p Drafting Math: credit-math.md
+  - Keyframes vs References: modes.md
